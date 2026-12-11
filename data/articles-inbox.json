@@ -1,8 +1,50 @@
 {
-  "last_updated": "2026-12-10T16:54:42.700166+00:00",
-  "total_articles": 120,
-  "new_articles_today": 6,
+  "last_updated": "2026-12-11T18:14:33.349895+00:00",
+  "total_articles": 123,
+  "new_articles_today": 3,
   "articles": [
+    {
+      "id": "0a46d6511bf9fd25",
+      "title": "Debate on devolution",
+      "source": "The Express Tribune",
+      "category": "Opinion and Editorials",
+      "url": "https://tribune.com.pk/story/2644962/debate-on-devolution",
+      "published": "2026-12-10T14:55:15+00:00",
+      "author": "editorial",
+      "rss_summary": "Devolution of power and the creation of more administrative units are a sine qua non for good governance",
+      "collection_status": "collected",
+      "analysis_status": "completed",
+      "collected_at": "2026-12-11T18:14:33.347538+00:00",
+      "analysed_at": "2026-12-11T18:15:31.508278+00:00"
+    },
+    {
+      "id": "2a38da4c41c3b218",
+      "title": "Confidence gap",
+      "source": "The Express Tribune",
+      "category": "Opinion and Editorials",
+      "url": "https://tribune.com.pk/story/2644963/confidence-gap",
+      "published": "2026-12-10T14:55:15+00:00",
+      "author": "editorial",
+      "rss_summary": "Consumer confidence in economy remains concerningly low",
+      "collection_status": "collected",
+      "analysis_status": "completed",
+      "collected_at": "2026-12-11T18:14:33.347651+00:00",
+      "analysed_at": "2026-12-11T18:16:11.709367+00:00"
+    },
+    {
+      "id": "63aaedda760eb118",
+      "title": "Fleeing from despair",
+      "source": "The Express Tribune",
+      "category": "Opinion and Editorials",
+      "url": "https://tribune.com.pk/story/2644964/fleeing-from-despair",
+      "published": "2026-12-10T14:55:15+00:00",
+      "author": "editorial",
+      "rss_summary": "It is the desperation of those seeking to escape the country that sustains human traffickers' business",
+      "collection_status": "collected",
+      "analysis_status": "completed",
+      "collected_at": "2026-12-11T18:14:33.347737+00:00",
+      "analysed_at": "2026-12-11T18:16:38.828457+00:00"
+    },
     {
       "id": "b8bc548c27d90f12",
       "title": "Rupee bond",
@@ -68,8 +110,9 @@
       "author": "none@none.com (Editorial)",
       "rss_summary": "IT is difficult not to become jaded when parliament fails, time and again, to live up to its role as the apex national forum for debate and politics. And yet, Tuesday’s session, which saw the ruling parties push through an extension in governor’s rule in KP , still managed to raise eyebrows. A joint sitting of parliament had been presented with a resolution to extend governor’s rule in KP by two months, based on a letter written by the PPP-appointed governor to the prime minister. The governor had reportedly written that terrorism in his province had yet to be fully tackled, and that a constitutional breakdown persisted. The federal cabinet had already approved the measure before the session and the PML-N-led government, with its allies in tow, was eager to see it passed. So eager, apparently, that a vote was called before the debate had reached any conclusion. A heavy heart, it seems, has never yet stayed the PPP’s hand. For all its chairman’s recent handwringing over the state of Pakistani democracy and the party’s differences with its ruling partner, the PPP once again voted comfortably with the PML-N. Though it calls itself the party of the 18th Amendment and provincial autonom",
       "collection_status": "collected",
-      "analysis_status": "pending",
-      "collected_at": "2026-12-10T16:54:42.545615+00:00"
+      "analysis_status": "fetch_error",
+      "collected_at": "2026-12-10T16:54:42.545615+00:00",
+      "analysis_message": "403 Client Error: Forbidden for url: https://www.dawn.com/news/2050205/heavy-hearts"
     },
     {
       "id": "b402574fc7877f9a",
@@ -95,8 +138,9 @@
       "author": "none@none.com (Aqdas Afzal)",
       "rss_summary": "JFK, New York City’s iconic airport, was frigid that night as passengers boarded the shuttle for PIA’s Karachi-bound 747. But despite the bone-chilling cold, the glowing bonhomie among passengers seemed to generate much-needed warmth. It was December 1999, but this journey is still fresh in my mind. Earlier that day, I had flown in from Columbus, Ohio, on my way to visit Pakistan at the end of my sophomore year of undergraduate studies in the US. I had just finished a fascinating course on China that walked students through Chinese history, culture, politics, and economy. Back then, a course on China only had novelty value as US academia were drunk on India’s rise. Little did they know that the hangover would prove as punishing as the intoxication was euphoric. The course’s final exam inquired about China’s chances in the coming years. I argued that China would do well, not least because it had recently tested Shenzhou-1, an uncrewed spacecraft, making it only the third such nation after the US and Soviet Union. Fittingly, Shenzhou-24, an upgraded descendant of the first Shenzhou spacecraft, powered by the same rocket family — Long March 2F — recently carried the first Pakistani as",
       "collection_status": "collected",
-      "analysis_status": "pending",
-      "collected_at": "2026-12-09T14:56:05.970861+00:00"
+      "analysis_status": "fetch_error",
+      "collected_at": "2026-12-09T14:56:05.970861+00:00",
+      "analysis_message": "403 Client Error: Forbidden for url: https://www.dawn.com/news/2050030/ad-astra-pakistan"
     },
     {
       "id": "90e620ec2f542197",
